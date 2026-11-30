@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-11-29T16:51:24.299Z",
+  "generatedAt": "2026-11-30T21:00:52.913Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "bfa899639c696b0ad38afb9a31c443c3b127a058"
+      "commit": "7d87b0037dae30c45a644eb085a174d7ff9af4a7"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 74371,
+    "entities": 74635,
     "official": 11658,
-    "homebrew": 62713,
+    "homebrew": 62977,
     "external": 68
   },
   "homebrew": {
@@ -402,6 +402,7 @@
       "raw/homebrew/collection/SilentSoren; Endwalker Compendium - Final Version.json",
       "raw/homebrew/collection/Spaghetti0; Artificer Expansion Pack - 2024.json",
       "raw/homebrew/collection/Spaghetti0; Healer - 2024.json",
+      "raw/homebrew/collection/Spaghetti0; Patreon.json",
       "raw/homebrew/collection/Spaghetti0; Summoner - 2024.json",
       "raw/homebrew/collection/Steamforged; Dungeon&Doggies Rules Companion.json",
       "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
@@ -532,6 +533,7 @@
       "raw/homebrew/subclass/Korvinagor; Swordcaller Sorcery.json",
       "raw/homebrew/subclass/Lady of Luck; Garlic Bread Domain Cleric.json",
       "raw/homebrew/subclass/LaserLlama; Alternate Barbarian Path of the Blood Knight.json",
+      "raw/homebrew/subclass/LaserLlama; Alternate Blood Hunter Orders.json",
       "raw/homebrew/subclass/LaserLlama; Arcane Traditions.json",
       "raw/homebrew/subclass/LaserLlama; Artificer Specialties & Infusion Options.json",
       "raw/homebrew/subclass/LaserLlama; Bard Colleges.json",
@@ -691,7 +693,7 @@
       "raw/homebrew/subclass/zeek0; Hearth Domain Cleric.json",
       "raw/homebrew/subclass/zeek0; Ruin Domain.json"
     ],
-    "classFileCount": 644,
+    "classFileCount": 646,
     "raceFiles": [
       "raw/homebrew/class/Aron; Demi-Dragon.json",
       "raw/homebrew/class/High Lord Amaram; Witcher Class.json",
@@ -805,6 +807,7 @@
       "raw/homebrew/collection/SilentSoren; Endwalker Compendium - Final Version.json",
       "raw/homebrew/collection/Skybug12; Mousefolk 2_2.json",
       "raw/homebrew/collection/SpaceJamming; The Homebrew of Etheria.json",
+      "raw/homebrew/collection/Spaghetti0; Patreon.json",
       "raw/homebrew/collection/Steamforged; Dungeon&Doggies Rules Companion.json",
       "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
       "raw/homebrew/collection/Storyteller; World of Collabris.json",
@@ -903,6 +906,7 @@
       "raw/homebrew/race/thoroughlysketchy; Detect Greater Balance.json",
       "raw/homebrew/race/timemrick's Daughter; Mudborn.json",
       "raw/homebrew/race/u_zipperondisney; Illithid.json",
+      "raw/homebrew/subclass/DnDMessiah; Animeisekai.json",
       "raw/homebrew/subclass/KibblesTasty; Very Serious Character Options.json",
       "raw/homebrew/subrace/Dade F., Jonah M.; Dusk Elf.json",
       "raw/homebrew/subrace/SabotageThis; Ash Elves.json",
@@ -911,7 +915,7 @@
       "raw/homebrew/subrace/Valerion; Silverwit Halfling.json",
       "raw/homebrew/subrace/themagictavern; Genasi Subraces.json"
     ],
-    "raceFileCount": 217,
+    "raceFileCount": 219,
     "filesByType": {
       "item": [
         "raw/homebrew/background/D&D Wiki; Featured Quality Backgrounds.json",
@@ -1134,6 +1138,8 @@
         "raw/homebrew/collection/SilentSoren; Endwalker Compendium - Final Version.json",
         "raw/homebrew/collection/Sokan; Yastah.json",
         "raw/homebrew/collection/SpaceJamming; The Homebrew of Etheria.json",
+        "raw/homebrew/collection/Spaghetti0; Healer - 2024.json",
+        "raw/homebrew/collection/Spaghetti0; Patreon.json",
         "raw/homebrew/collection/Spaghetti0; Summoner - 2024.json",
         "raw/homebrew/collection/Steamforged; Dungeon&Doggies Rules Companion.json",
         "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
@@ -1422,6 +1428,7 @@
         "raw/homebrew/collection/SpaceJamming; The Homebrew of Etheria.json",
         "raw/homebrew/collection/Spaghetti0; Artificer Expansion Pack - 2024.json",
         "raw/homebrew/collection/Spaghetti0; Healer - 2024.json",
+        "raw/homebrew/collection/Spaghetti0; Patreon.json",
         "raw/homebrew/collection/Spaghetti0; Summoner - 2024.json",
         "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
         "raw/homebrew/collection/Storyteller; World of Collabris.json",
@@ -1655,6 +1662,7 @@
         "raw/homebrew/collection/SilentSoren; 5th Edition D&D x Final Fantasy XIV - Classes and Races Compendium.json",
         "raw/homebrew/collection/Sokan; Yastah.json",
         "raw/homebrew/collection/SpaceJamming; The Homebrew of Etheria.json",
+        "raw/homebrew/collection/Spaghetti0; Patreon.json",
         "raw/homebrew/collection/Steamforged; Dungeon&Doggies Rules Companion.json",
         "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
         "raw/homebrew/collection/Storyteller; World of Collabris.json",
@@ -1809,6 +1817,7 @@
         "raw/homebrew/collection/Privateer Press; Iron Kingdoms Requiem - Core Book.json",
         "raw/homebrew/collection/Privateer Press; Iron Kingdoms Requiem - Deep Wild.json",
         "raw/homebrew/collection/Sara Thompson; The Combat Wheelchair.json",
+        "raw/homebrew/collection/Spaghetti0; Patreon.json",
         "raw/homebrew/collection/Steamforged; Dungeon&Doggies Rules Companion.json",
         "raw/homebrew/collection/The Parchment Architect; World of Archeria.json",
         "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
@@ -2045,6 +2054,8 @@
         "raw/homebrew/collection/SilentSoren; Endwalker Compendium - Final Version.json",
         "raw/homebrew/collection/SpaceJamming; The Homebrew of Etheria.json",
         "raw/homebrew/collection/Spaghetti0; Artificer Expansion Pack - 2024.json",
+        "raw/homebrew/collection/Spaghetti0; Healer - 2024.json",
+        "raw/homebrew/collection/Spaghetti0; Patreon.json",
         "raw/homebrew/collection/Spaghetti0; Summoner - 2024.json",
         "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
         "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
@@ -2240,6 +2251,7 @@
         "raw/homebrew/collection/Sara Thompson; The Combat Wheelchair.json",
         "raw/homebrew/collection/SilentSoren; 5th Edition D&D x Final Fantasy XIV - Classes and Races Compendium.json",
         "raw/homebrew/collection/SilentSoren; Endwalker Compendium - Final Version.json",
+        "raw/homebrew/collection/Spaghetti0; Patreon.json",
         "raw/homebrew/collection/Storyteller; World of Collabris.json",
         "raw/homebrew/collection/Tercept; knerd.json",
         "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
