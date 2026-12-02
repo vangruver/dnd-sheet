@@ -1,27 +1,27 @@
 {
   "schema": 3,
-  "generatedAt": "2026-11-30T21:00:52.913Z",
+  "generatedAt": "2026-12-02T05:35:08.399Z",
   "sources": [
     {
       "key": "2024",
       "url": "https://github.com/5etools-mirror-3/5etools-src.git",
       "type": "official",
       "edition": "2024",
-      "commit": "2512db75eb48ef06f6190b086a82430887906dca"
+      "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c"
     },
     {
       "key": "2014",
       "url": "https://github.com/5etools-mirror-3/5etools-2014-src.git",
       "type": "official",
       "edition": "2014",
-      "commit": "64de4ff32d343580e69f2212687468ef7e2d59da"
+      "commit": "a1d12afbd244f45107028d5cc4eb20a5574ca1af"
     },
     {
       "key": "homebrew",
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "7d87b0037dae30c45a644eb085a174d7ff9af4a7"
+      "commit": "7af8199d26e986a7ba01c13ca212c06a6fa46e04"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 74635,
+    "entities": 74639,
     "official": 11658,
-    "homebrew": 62977,
+    "homebrew": 62981,
     "external": 68
   },
   "homebrew": {
@@ -821,6 +821,7 @@
       "raw/homebrew/collection/Wizards of the Coast; System Reference Document (SRD).json",
       "raw/homebrew/collection/nitro_dynamite18; Talon's Codex of Secrets.json",
       "raw/homebrew/collection/windrockstar; Tales of new worlds.json",
+      "raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
       "raw/homebrew/race/Alice Witchfire; Koradi.json",
       "raw/homebrew/race/AmbyNavy and Moss; Miceling of Cimmeris.json",
       "raw/homebrew/race/BJHypes; Muppetborn.json",
@@ -915,7 +916,7 @@
       "raw/homebrew/subrace/Valerion; Silverwit Halfling.json",
       "raw/homebrew/subrace/themagictavern; Genasi Subraces.json"
     ],
-    "raceFileCount": 219,
+    "raceFileCount": 220,
     "filesByType": {
       "item": [
         "raw/homebrew/background/D&D Wiki; Featured Quality Backgrounds.json",

@@ -1,27 +1,27 @@
 {
   "schema": 3,
-  "generatedAt": "2026-11-30T21:00:52.913Z",
+  "generatedAt": "2026-12-02T05:35:08.399Z",
   "sources": [
     {
       "key": "2024",
       "url": "https://github.com/5etools-mirror-3/5etools-src.git",
       "type": "official",
       "edition": "2024",
-      "commit": "2512db75eb48ef06f6190b086a82430887906dca"
+      "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c"
     },
     {
       "key": "2014",
       "url": "https://github.com/5etools-mirror-3/5etools-2014-src.git",
       "type": "official",
       "edition": "2014",
-      "commit": "64de4ff32d343580e69f2212687468ef7e2d59da"
+      "commit": "a1d12afbd244f45107028d5cc4eb20a5574ca1af"
     },
     {
       "key": "homebrew",
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "7d87b0037dae30c45a644eb085a174d7ff9af4a7"
+      "commit": "7af8199d26e986a7ba01c13ca212c06a6fa46e04"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 74635,
+    "entities": 74639,
     "official": 11658,
-    "homebrew": 62977,
+    "homebrew": 62981,
     "external": 68
   },
   "entities": [
@@ -543055,6 +543055,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "optionalfeature:LifeBetweenSinAndGrace:Eldritch Adaptation:raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
+      "type": "optionalfeature",
+      "name": "Eldritch Adaptation",
+      "source": "LifeBetweenSinAndGrace",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "optionalfeature:COFSA:Eldritch Annhilation:raw/homebrew/collection/Genuine Fantasy Press; The Compendium of Forgotten Secrets - Awakening.json",
       "type": "optionalfeature",
       "name": "Eldritch Annhilation",
@@ -743119,6 +743135,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "race:LifeBetweenSinAndGrace:Bloodborn:raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
+      "type": "race",
+      "name": "Bloodborn",
+      "source": "LifeBetweenSinAndGrace",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "race:DaiOni:Blue Oni (Dai-Oni):raw/external/race/D&D Wiki; Dai-Oni.json",
       "type": "race",
       "name": "Blue Oni (Dai-Oni)",
@@ -746680,6 +746712,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/FungusAmongUs; Abi-Dalzim's Abhorrent Adventurers.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "race:LifeBetweenSinAndGrace:Eldritch Homunculus:raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
+      "type": "race",
+      "name": "Eldritch Homunculus",
+      "source": "LifeBetweenSinAndGrace",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -756392,6 +756440,22 @@
       "external": false,
       "edition": "2014",
       "file": "raw/2014/races.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "race:LifeBetweenSinAndGrace:P-VAL-027 : EDEN:raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
+      "type": "race",
+      "name": "P-VAL-027 : EDEN",
+      "source": "LifeBetweenSinAndGrace",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/feat/DnDMessiah; Life between Sin And Grace.json",
       "classes": [],
       "className": null,
       "classSource": null,
