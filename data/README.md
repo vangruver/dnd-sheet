@@ -10,13 +10,13 @@ Este diretório é gerado automaticamente pelo GitHub Actions.
 
 ## Última atualização
 
-2026-12-05T16:56:45.163Z
+2026-12-06T16:55:52.169Z
 
 ## Entidades
 
-Total: 75165
+Total: 75166
 
-Oficial: 11658
+Oficial: 11659
 
 Homebrew: 63507
 

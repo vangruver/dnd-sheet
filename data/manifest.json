@@ -1,20 +1,20 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-05T16:56:45.163Z",
+  "generatedAt": "2026-12-06T16:55:52.169Z",
   "sources": [
     {
       "key": "2024",
       "url": "https://github.com/5etools-mirror-3/5etools-src.git",
       "type": "official",
       "edition": "2024",
-      "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c"
+      "commit": "01b77a4f43acd1de2822250d1046f1a4d83334ec"
     },
     {
       "key": "2014",
       "url": "https://github.com/5etools-mirror-3/5etools-2014-src.git",
       "type": "official",
       "edition": "2014",
-      "commit": "a1d12afbd244f45107028d5cc4eb20a5574ca1af"
+      "commit": "7fbfd196fbe20142a76bf16e7581d6f654551a5c"
     },
     {
       "key": "homebrew",
@@ -39,8 +39,8 @@
     }
   ],
   "totals": {
-    "entities": 75165,
-    "official": 11658,
+    "entities": 75166,
+    "official": 11659,
     "homebrew": 63507,
     "external": 68
   },
@@ -160907,6 +160907,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/Karl Nicolas; Tome of Mystical Tattoos.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "item:MisMV2:Chroapicosoa Fruit:raw/2024/items.json",
+      "type": "item",
+      "name": "Chroapicosoa Fruit",
+      "source": "MisMV2",
+      "homebrew": false,
+      "prerelease": false,
+      "external": false,
+      "edition": "2024",
+      "file": "raw/2024/items.json",
       "classes": [],
       "className": null,
       "classSource": null,
