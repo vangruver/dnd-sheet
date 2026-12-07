@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-06T16:55:52.169Z",
+  "generatedAt": "2026-12-07T21:35:39.852Z",
   "sources": [
     {
       "key": "2024",
@@ -21,14 +21,14 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "0d0ebec775dc7984fb9b8c9e8bd751ab55c653ed"
+      "commit": "7ca0e8cdb37d8c65ca4e4ad3188fa40a2008c4f7"
     },
     {
       "key": "prerelease",
       "url": "https://github.com/TheGiddyLimit/unearthed-arcana.git",
       "type": "prerelease",
       "edition": "both",
-      "commit": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1"
+      "commit": "5591f295cb44b48e8131ae50f076f6182f8ea220"
     },
     {
       "key": "external",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 75166,
+    "entities": 75172,
     "official": 11659,
-    "homebrew": 63507,
+    "homebrew": 63513,
     "external": 68
   },
   "entities": [
@@ -46850,6 +46850,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "feat:LifeBetweenSinAndGrace:Expanded Research:raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
+      "type": "feat",
+      "name": "Expanded Research",
+      "source": "LifeBetweenSinAndGrace",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "feat:TalentTreesMod:Experienced Gambler:raw/homebrew/feat/ImFromNASA; Talent Trees (Modified).json",
       "type": "feat",
       "name": "Experienced Gambler",
@@ -80299,22 +80315,6 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
-      "classes": [],
-      "className": null,
-      "classSource": null,
-      "hd": null,
-      "spellcastingAbility": null
-    },
-    {
-      "id": "feat:LifeBetweenSinAndGrace:Sigil of Behemoth:raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
-      "type": "feat",
-      "name": "Sigil of Behemoth",
-      "source": "LifeBetweenSinAndGrace",
-      "homebrew": true,
-      "prerelease": false,
-      "external": false,
-      "edition": "both",
-      "file": "raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -488498,6 +488498,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "optionalfeature:FftForbiddenTome:Aurum Malediction:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "type": "optionalfeature",
+      "name": "Aurum Malediction",
+      "source": "FftForbiddenTome",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "optionalfeature:GelidityCircleOfTheLoneWolf:Authority:raw/homebrew/subclass/Gelidity; Circle of the Lone Wolf.json",
       "type": "optionalfeature",
       "name": "Authority",
@@ -556994,6 +557010,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "optionalfeature:FftForbiddenTome:Everlasting Reliquary:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "type": "optionalfeature",
+      "name": "Everlasting Reliquary",
+      "source": "FftForbiddenTome",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "optionalfeature:FftForbiddenTome:Every Door Leads Somewhere:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "type": "optionalfeature",
       "name": "Every Door Leads Somewhere",
@@ -589035,6 +589067,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/SilentSoren; Endwalker Compendium - Final Version.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:FftForbiddenTome:Hemal Usurpation:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "type": "optionalfeature",
+      "name": "Hemal Usurpation",
+      "source": "FftForbiddenTome",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -635826,6 +635874,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "optionalfeature:LifeBetweenSinAndGrace:One Above All:raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
+      "type": "optionalfeature",
+      "name": "One Above All",
+      "source": "LifeBetweenSinAndGrace",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "optionalfeature:DS:E:One Against Many:raw/homebrew/optionalfeature/Damian Steele; Exploits.json",
       "type": "optionalfeature",
       "name": "One Against Many",
@@ -639787,6 +639851,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:LifeBetweenSinAndGrace:Pact of the Gift From Heaven:raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
+      "type": "optionalfeature",
+      "name": "Pact of the Gift From Heaven",
+      "source": "LifeBetweenSinAndGrace",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Life between Sin And Grace.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -732539,6 +732619,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/optionalfeature/DawnforgedCast; Warlock Invocations Reforged.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:FftForbiddenTome:Verminous Regency:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "type": "optionalfeature",
+      "name": "Verminous Regency",
+      "source": "FftForbiddenTome",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "classes": [],
       "className": null,
       "classSource": null,

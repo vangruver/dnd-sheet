@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-06T16:55:52.169Z",
+  "generatedAt": "2026-12-07T21:35:39.852Z",
   "sources": [
     {
       "key": "2024",
@@ -21,14 +21,14 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "0d0ebec775dc7984fb9b8c9e8bd751ab55c653ed"
+      "commit": "7ca0e8cdb37d8c65ca4e4ad3188fa40a2008c4f7"
     },
     {
       "key": "prerelease",
       "url": "https://github.com/TheGiddyLimit/unearthed-arcana.git",
       "type": "prerelease",
       "edition": "both",
-      "commit": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1"
+      "commit": "5591f295cb44b48e8131ae50f076f6182f8ea220"
     },
     {
       "key": "external",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 75166,
+    "entities": 75172,
     "official": 11659,
-    "homebrew": 63507,
+    "homebrew": 63513,
     "external": 68
   },
   "homebrew": {
