@@ -10,7 +10,7 @@ Este diretório é gerado automaticamente pelo GitHub Actions.
 
 ## Última atualização
 
-2026-12-07T21:35:39.852Z
+2026-12-08T20:09:28.328Z
 
 ## Entidades
 
