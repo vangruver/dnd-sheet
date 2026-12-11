@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-09T23:15:22.137Z",
+  "generatedAt": "2026-12-11T01:20:00.370Z",
   "sources": [
     {
       "key": "2024",
@@ -21,14 +21,14 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "997d982aefb2a3da437c38249b27545d46a40bb4"
+      "commit": "6f0051e3f31b28a4ce485d36fc181be01e528008"
     },
     {
       "key": "prerelease",
       "url": "https://github.com/TheGiddyLimit/unearthed-arcana.git",
       "type": "prerelease",
       "edition": "both",
-      "commit": "5591f295cb44b48e8131ae50f076f6182f8ea220"
+      "commit": "1b8d635f0bea408fd2a6a32b36def70f7a5b778e"
     },
     {
       "key": "external",
@@ -39,8 +39,8 @@
     }
   ],
   "totals": {
-    "entities": 75444,
-    "official": 11659,
+    "entities": 75448,
+    "official": 11663,
     "homebrew": 63785,
     "external": 68
   },
@@ -2395,9 +2395,10 @@
       "raw/prerelease/subclass/Unearthed Arcana 2025 - Horror Subclasses.json",
       "raw/prerelease/subclass/Unearthed Arcana 2025 - Subclasses Update.json",
       "raw/prerelease/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json",
+      "raw/prerelease/subclass/Unearthed Arcana 2026 - Underdark Options 3.json",
       "raw/prerelease/subclass/Unearthed Arcana 2026 - Villainous Options 2.json"
     ],
-    "classFileCount": 71,
+    "classFileCount": 72,
     "raceFiles": [
       "raw/prerelease/collection/Unearthed Arcana - Dragonmarks.json",
       "raw/prerelease/collection/Unearthed Arcana - Eberron.json",
