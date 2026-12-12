@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-12T01:19:29.226Z",
+  "generatedAt": "2026-12-12T23:53:36.689Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "6f0051e3f31b28a4ce485d36fc181be01e528008"
+      "commit": "48aadc2ba260af0597ce1b641a46261c5fcf4e64"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 75448,
+    "entities": 75661,
     "official": 11663,
-    "homebrew": 63785,
+    "homebrew": 63998,
     "external": 68
   },
   "homebrew": {
@@ -820,6 +820,7 @@
       "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "raw/homebrew/collection/The Parchment Architect; World of Archeria.json",
       "raw/homebrew/collection/The Uncrowned Heir; Inheritance of Avalon.json",
+      "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
       "raw/homebrew/collection/Tony Casper; Caliya's Chronicle of Runes.json",
       "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
       "raw/homebrew/collection/Vauxs; Vauxs' Discord Homebrew Extravaganza.json",
@@ -920,7 +921,7 @@
       "raw/homebrew/subrace/Valerion; Silverwit Halfling.json",
       "raw/homebrew/subrace/themagictavern; Genasi Subraces.json"
     ],
-    "raceFileCount": 222,
+    "raceFileCount": 223,
     "filesByType": {
       "item": [
         "raw/homebrew/background/D&D Wiki; Featured Quality Backgrounds.json",
@@ -1009,6 +1010,7 @@
         "raw/homebrew/collection/Echidna Design; Honkonomicon.json",
         "raw/homebrew/collection/Ed Greenwood; Thay Land of the Red Wizards.json",
         "raw/homebrew/collection/Emperror; Emperror's New Groove.json",
+        "raw/homebrew/collection/Eventyr Games; Milando's Guide to Magical Marvels.json",
         "raw/homebrew/collection/Eventyr Games; Wanderer's Guide to Merchants & Magic.json",
         "raw/homebrew/collection/Fey Rune Labs; The Gunpowder Codex.json",
         "raw/homebrew/collection/Free League; The Lord of the Rings Roleplaying.json",
@@ -1446,7 +1448,9 @@
         "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
         "raw/homebrew/collection/Storyteller; World of Collabris.json",
         "raw/homebrew/collection/The Blackthorn Company; Salt, Steel, and Silver.json",
+        "raw/homebrew/collection/The Exiled Stargazer; Beneath the Broken Zodiac.json",
         "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+        "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
         "raw/homebrew/collection/Tony Casper; Caliya's Chronicle of Runes.json",
         "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
         "raw/homebrew/collection/Vall Syrene; Circle of the Honk.json",
@@ -1682,9 +1686,11 @@
         "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
         "raw/homebrew/collection/Storyteller; World of Collabris.json",
         "raw/homebrew/collection/The Blackthorn Company; Salt, Steel, and Silver.json",
+        "raw/homebrew/collection/The Exiled Stargazer; Beneath the Broken Zodiac.json",
         "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
         "raw/homebrew/collection/The Uncrowned Heir; Inheritance of Avalon.json",
         "raw/homebrew/collection/The Veiled Reader; Arcana Unbound.json",
+        "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
         "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
         "raw/homebrew/collection/Various; Lyra's Legendarium.json",
         "raw/homebrew/collection/Vauxs; Vauxs' Discord Homebrew Extravaganza.json",
