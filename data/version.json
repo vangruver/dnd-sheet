@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-15T04:45:13.143Z",
+  "generatedAt": "2026-12-16T03:37:06.104Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "5f8a3877849901496481ff757f6ab744bb6a5772"
+      "commit": "70437d10e9990a63499e607a1f8aaf2c9af0068b"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 75661,
+    "entities": 75871,
     "official": 11663,
-    "homebrew": 63998,
+    "homebrew": 64208,
     "external": 68
   },
   "homebrew": {
@@ -309,6 +309,7 @@
       "raw/homebrew/collection/Gustavo Ramirez; Zorindis Campaign Setting.json",
       "raw/homebrew/collection/Haven; All Beneath the Yonder Seas and Streams.json",
       "raw/homebrew/collection/Haven; All the Lights in the Sky are Stars.json",
+      "raw/homebrew/collection/Haven; Archive of Entombed Omens and Neglected Secrets.json",
       "raw/homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
       "raw/homebrew/collection/Hit Point Press; Humblewood Tales.json",
       "raw/homebrew/collection/Hit Point Press; The Fablemaker's Deck of Many Things.json",
@@ -695,7 +696,7 @@
       "raw/homebrew/subclass/zeek0; Hearth Domain Cleric.json",
       "raw/homebrew/subclass/zeek0; Ruin Domain.json"
     ],
-    "classFileCount": 648,
+    "classFileCount": 649,
     "raceFiles": [
       "raw/homebrew/class/Aron; Demi-Dragon.json",
       "raw/homebrew/class/High Lord Amaram; Witcher Class.json",
@@ -752,6 +753,7 @@
       "raw/homebrew/collection/HambiWalnut; Mimic Race.json",
       "raw/homebrew/collection/Haven; All Beneath the Yonder Seas and Streams.json",
       "raw/homebrew/collection/Haven; All the Lights in the Sky are Stars.json",
+      "raw/homebrew/collection/Haven; Archive of Entombed Omens and Neglected Secrets.json",
       "raw/homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
       "raw/homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json",
       "raw/homebrew/collection/InxSinon; Tera's Travels At the Peaks of Gravity.json",
@@ -921,7 +923,7 @@
       "raw/homebrew/subrace/Valerion; Silverwit Halfling.json",
       "raw/homebrew/subrace/themagictavern; Genasi Subraces.json"
     ],
-    "raceFileCount": 223,
+    "raceFileCount": 224,
     "filesByType": {
       "item": [
         "raw/homebrew/background/D&D Wiki; Featured Quality Backgrounds.json",
@@ -1042,6 +1044,7 @@
         "raw/homebrew/collection/HapHazred; Wyldefarne.json",
         "raw/homebrew/collection/Haven; All Beneath the Yonder Seas and Streams.json",
         "raw/homebrew/collection/Haven; All the Lights in the Sky are Stars.json",
+        "raw/homebrew/collection/Haven; Archive of Entombed Omens and Neglected Secrets.json",
         "raw/homebrew/collection/Heavyarms; The Complete Armorer's Handbook.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Tales.json",
@@ -1346,6 +1349,7 @@
         "raw/homebrew/collection/HapHazred; Wyldefarne.json",
         "raw/homebrew/collection/Haven; All Beneath the Yonder Seas and Streams.json",
         "raw/homebrew/collection/Haven; All the Lights in the Sky are Stars.json",
+        "raw/homebrew/collection/Haven; Archive of Entombed Omens and Neglected Secrets.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Tales.json",
         "raw/homebrew/collection/InxSinon; Tera's Travels At the Peaks of Gravity.json",
@@ -1610,6 +1614,7 @@
         "raw/homebrew/collection/Grimley533; Player's Guide to Insectopia.json",
         "raw/homebrew/collection/HambiWalnut; Mimic Race.json",
         "raw/homebrew/collection/Haven; All Beneath the Yonder Seas and Streams.json",
+        "raw/homebrew/collection/Haven; Archive of Entombed Omens and Neglected Secrets.json",
         "raw/homebrew/collection/Heavyarms; The Complete Armorer's Handbook.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Tales.json",
@@ -2008,6 +2013,7 @@
         "raw/homebrew/collection/Grimley533; Player's Guide to Insectopia.json",
         "raw/homebrew/collection/Harry Florence; Enchanted Tattoos for 5e.json",
         "raw/homebrew/collection/Haven; All Beneath the Yonder Seas and Streams.json",
+        "raw/homebrew/collection/Haven; Archive of Entombed Omens and Neglected Secrets.json",
         "raw/homebrew/collection/Heavyarms; The Complete Armorer's Handbook.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
         "raw/homebrew/collection/Hit Point Press; Humblewood Tales.json",
@@ -2086,6 +2092,7 @@
         "raw/homebrew/collection/Spaghetti0; Summoner - 2024.json",
         "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
         "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+        "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
         "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
         "raw/homebrew/collection/Ujio21; Gunslinger.json",
         "raw/homebrew/collection/Vorpal Dice Press; Variant Fighter.json",
