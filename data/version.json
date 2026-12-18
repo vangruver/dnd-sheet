@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-17T15:00:04.734Z",
+  "generatedAt": "2026-12-18T14:49:33.503Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "70437d10e9990a63499e607a1f8aaf2c9af0068b"
+      "commit": "4881210b20d9a9f7c6594a062a62e76dbf6d42af"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 75871,
+    "entities": 76104,
     "official": 11663,
-    "homebrew": 64208,
+    "homebrew": 64441,
     "external": 68
   },
   "homebrew": {
@@ -416,6 +416,7 @@
       "raw/homebrew/collection/The Crimson Covenant; Oaths Written in Blood.json",
       "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "raw/homebrew/collection/The Parchment Architect; World of Archeria.json",
+      "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
       "raw/homebrew/collection/Tony Casper; Caliya's Chronicle of Runes.json",
       "raw/homebrew/collection/Tyler Stokes; Belzor's Magical Manifesto.json",
       "raw/homebrew/collection/Ujio21; Gunslinger.json",
@@ -696,7 +697,7 @@
       "raw/homebrew/subclass/zeek0; Hearth Domain Cleric.json",
       "raw/homebrew/subclass/zeek0; Ruin Domain.json"
     ],
-    "classFileCount": 649,
+    "classFileCount": 650,
     "raceFiles": [
       "raw/homebrew/class/Aron; Demi-Dragon.json",
       "raw/homebrew/class/High Lord Amaram; Witcher Class.json",

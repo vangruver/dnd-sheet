@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-17T15:00:04.734Z",
+  "generatedAt": "2026-12-18T14:49:33.503Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "70437d10e9990a63499e607a1f8aaf2c9af0068b"
+      "commit": "4881210b20d9a9f7c6594a062a62e76dbf6d42af"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 75871,
+    "entities": 76104,
     "official": 11663,
-    "homebrew": 64208,
+    "homebrew": 64441,
     "external": 68
   },
   "entities": [
@@ -171291,6 +171291,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/Tercept; knerd.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "item:TalesOfAncientRealmsAndMythos:Coin Case:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "item",
+      "name": "Coin Case",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -489010,22 +489026,6 @@
       "spellcastingAbility": null
     },
     {
-      "id": "optionalfeature:WizardBunnyEnchanterClass24:Arcane Conversion:raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
-      "type": "optionalfeature",
-      "name": "Arcane Conversion",
-      "source": "WizardBunnyEnchanterClass24",
-      "homebrew": true,
-      "prerelease": false,
-      "external": false,
-      "edition": "both",
-      "file": "raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
-      "classes": [],
-      "className": null,
-      "classSource": null,
-      "hd": null,
-      "spellcastingAbility": null
-    },
-    {
       "id": "optionalfeature:PlayerTalents2:Arcane Defender:raw/homebrew/optionalfeature/Dragonix; Character Options Talents Book 2.json",
       "type": "optionalfeature",
       "name": "Arcane Defender",
@@ -493067,6 +493067,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/subclass/devikyn; Way of the Four Elements Streamlined.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:As One:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "optionalfeature",
+      "name": "As One",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -510955,6 +510971,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:Borrowed Time:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "optionalfeature",
+      "name": "Borrowed Time",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -562818,6 +562850,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:Equivalent Exchange:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "optionalfeature",
+      "name": "Equivalent Exchange",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "optionalfeature:MageHandPressCompleteBinder:Erebus, The Shadow Interminable:raw/homebrew/class/Mage Hand Press; Complete Binder.json",
       "type": "optionalfeature",
       "name": "Erebus, The Shadow Interminable",
@@ -564955,22 +565003,6 @@
       "external": false,
       "edition": "both",
       "file": "raw/prerelease/class/Unearthed Arcana 2025 - The Psion.json",
-      "classes": [],
-      "className": null,
-      "classSource": null,
-      "hd": null,
-      "spellcastingAbility": null
-    },
-    {
-      "id": "optionalfeature:WizardBunnyEnchanterClass24:Expanded Clarity:raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
-      "type": "optionalfeature",
-      "name": "Expanded Clarity",
-      "source": "WizardBunnyEnchanterClass24",
-      "homebrew": true,
-      "prerelease": false,
-      "external": false,
-      "edition": "both",
-      "file": "raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -584306,6 +584338,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:Gift From Heaven:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "optionalfeature",
+      "name": "Gift From Heaven",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "optionalfeature:GH:Gift of Expansive Knowledge:raw/homebrew/collection/Ghostfire Gaming; Grim Hollow - Campaign Guide - 2014.json",
       "type": "optionalfeature",
       "name": "Gift of Expansive Knowledge",
@@ -596843,22 +596891,6 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/class/Tandra_Boy; The Empowered.json",
-      "classes": [],
-      "className": null,
-      "classSource": null,
-      "hd": null,
-      "spellcastingAbility": null
-    },
-    {
-      "id": "optionalfeature:WizardBunnyEnchanterClass24:Heroic Reservoir:raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
-      "type": "optionalfeature",
-      "name": "Heroic Reservoir",
-      "source": "WizardBunnyEnchanterClass24",
-      "homebrew": true,
-      "prerelease": false,
-      "external": false,
-      "edition": "both",
-      "file": "raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -647250,22 +647282,6 @@
       "spellcastingAbility": null
     },
     {
-      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:Pact of the Gift From Heaven:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
-      "type": "optionalfeature",
-      "name": "Pact of the Gift From Heaven",
-      "source": "TalesOfAncientRealmsAndMythos",
-      "homebrew": true,
-      "prerelease": false,
-      "external": false,
-      "edition": "both",
-      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
-      "classes": [],
-      "className": null,
-      "classSource": null,
-      "hd": null,
-      "spellcastingAbility": null
-    },
-    {
       "id": "optionalfeature:MorgraveMiscellany:Pact of the Host:raw/homebrew/collection/Keith Baker; Morgrave Miscellany.json",
       "type": "optionalfeature",
       "name": "Pact of the Host",
@@ -650763,6 +650779,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/JoeyJoestar; Good and Evil.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:Perfect Vessel:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "optionalfeature",
+      "name": "Perfect Vessel",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -659755,6 +659787,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/EN Publishing; Level Up-Advanced 5th Edition Adventurer's Guide.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:Price for Power:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "optionalfeature",
+      "name": "Price for Power",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -668955,6 +669003,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/class/Dillon, Haeck, Hübrich, Lewis, Pinto; The Game Master's Book of Legendary Draongs.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:WizardBunnyEnchanterClass24:Recharge:raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
+      "type": "optionalfeature",
+      "name": "Recharge",
+      "source": "WizardBunnyEnchanterClass24",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/class/TheWizardBunny; Enchanter Class (2024).json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -689131,6 +689195,22 @@
       "external": false,
       "edition": "both",
       "file": "raw/homebrew/collection/Modnar; Modnars Menagerie of (most often Mamialian) Mates - Familiars and Companions.json",
+      "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "optionalfeature:TalesOfAncientRealmsAndMythos:Shared Soul:raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
+      "type": "optionalfeature",
+      "name": "Shared Soul",
+      "source": "TalesOfAncientRealmsAndMythos",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/DnDMessiah; Tales of Ancient Realms and Mythos.json",
       "classes": [],
       "className": null,
       "classSource": null,
@@ -789545,6 +789625,28 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:A Soul of One's Own:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "A Soul of One's Own",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FoxfireVamp:A Taste for Blood:raw/homebrew/class/Foxfire94; Vampire.json",
       "type": "spell",
       "name": "A Taste for Blood",
@@ -789555,6 +789657,28 @@
       "edition": "both",
       "file": "raw/homebrew/class/Foxfire94; Vampire.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:A Thousandfold Benediction:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "A Thousandfold Benediction",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -802951,6 +803075,28 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Arachne's Grace:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Arachne's Grace",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:WandsNWizards:Arania Exumai:raw/homebrew/spell/Murphen44; WandsNWizards.json",
       "type": "spell",
       "name": "Arania Exumai",
@@ -806056,6 +806202,28 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Armament of the Eclipse:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Armament of the Eclipse",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:BB1000S:Armathor's Step:raw/homebrew/spell/Scott Bean, Hearth Harris, Jeremy Forbing; Blackstaff's Book of 1000 Spells.json",
       "type": "spell",
       "name": "Armathor's Step",
@@ -808357,6 +808525,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Asphodel's Mercy:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Asphodel's Mercy",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:SugiesGrimoiretotheUnknown:Asphyxiate:raw/homebrew/spell/Sugie; Sugie's Grimoire to the Unknown.json",
       "type": "spell",
       "name": "Asphyxiate",
@@ -809385,6 +809574,26 @@
       "edition": "both",
       "file": "raw/homebrew/spell/Sugie; Sugie's Grimoire to the Unknown.json",
       "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Atlas Pin:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Atlas Pin",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
         "Sorcerer",
         "Wizard"
       ],
@@ -811681,6 +811890,29 @@
         "Druid",
         "Bard",
         "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Avalanche Edge:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Avalanche Edge",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Paladin",
+        "Ranger",
+        "Sorcerer",
+        "Warlock",
         "Wizard"
       ],
       "className": null,
@@ -814959,6 +815191,28 @@
       "edition": "both",
       "file": "raw/homebrew/collection/SilentSoren; 5th Edition D&D x Final Fantasy XIV - Classes and Races Compendium.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Banner of the First Dawn:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Banner of the First Dawn",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -824595,6 +824849,26 @@
       "file": "raw/homebrew/spell/Frog God Games; Book of Lost Spells.json",
       "classes": [
         "Cleric"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Blessing of the Nine Muses:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Blessing of the Nine Muses",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -840340,6 +840614,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Caravan of the Sleeping Moon:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Caravan of the Sleeping Moon",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:YAG:Card Toss:raw/homebrew/collection/Yorviing; Yorviing's Arcane Grimoire.json",
       "type": "spell",
       "name": "Card Toss",
@@ -840727,6 +841022,27 @@
         "Wizard",
         "Sorcerer",
         "Warlock"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Cassandra's Curse:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Cassandra's Curse",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -845929,6 +846245,26 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Chorus of One:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Chorus of One",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:CrookedMoon14:Chorus of the Lost:raw/homebrew/collection/Avantris; Crooked Moon.json",
       "type": "spell",
       "name": "Chorus of the Lost",
@@ -846426,6 +846762,48 @@
         "Artificer",
         "Sorcerer",
         "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Cinderbones:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Cinderbones",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Cinderstride:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Cinderstride",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Sorcerer",
         "Wizard"
       ],
       "className": null,
@@ -852786,6 +853164,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Compass of Longing:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Compass of Longing",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Ranger",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FoxfireVamp:Compel:raw/homebrew/class/Foxfire94; Vampire.json",
       "type": "spell",
       "name": "Compel",
@@ -853773,6 +854172,27 @@
       "classes": [
         "Cleric",
         "Warlock"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Concord of the Colossus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Concord of the Colossus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -860932,6 +861352,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Coronation of the First Wyrm:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Coronation of the First Wyrm",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:SpellsofAntiquityCompleteEdition:Corporeal Instability:raw/homebrew/spell/Azzy homebrew; Spells of Antiquity - Complete Edition.json",
       "type": "spell",
       "name": "Corporeal Instability",
@@ -862834,6 +863275,28 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Court of the Mouse King:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Court of the Mouse King",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:BB1000S:Courtier's Cover:raw/homebrew/spell/Scott Bean, Hearth Harris, Jeremy Forbing; Blackstaff's Book of 1000 Spells.json",
       "type": "spell",
       "name": "Courtier's Cover",
@@ -862845,6 +863308,27 @@
       "file": "raw/homebrew/spell/Scott Bean, Hearth Harris, Jeremy Forbing; Blackstaff's Book of 1000 Spells.json",
       "classes": [
         "Bard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Coven of One:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Coven of One",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -867403,6 +867887,27 @@
       "edition": "both",
       "file": "raw/homebrew/collection/Sokan; Yastah.json",
       "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Crown of the Gorgon:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Crown of the Gorgon",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
         "Sorcerer",
         "Warlock",
         "Wizard"
@@ -876490,6 +876995,28 @@
       "file": "raw/homebrew/spell/Frog God Games; Book of Lost Spells.json",
       "classes": [
         "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Death's Interregnum:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Death's Interregnum",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Warlock",
         "Wizard"
       ],
       "className": null,
@@ -897444,6 +897971,26 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Earthdrum:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Earthdrum",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:BoLS:Earthen Blast:raw/homebrew/spell/Frog God Games; Book of Lost Spells.json",
       "type": "spell",
       "name": "Earthen Blast",
@@ -898679,6 +899226,26 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Echohammer:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Echohammer",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:BB1000S:Echoing Blow:raw/homebrew/spell/Scott Bean, Hearth Harris, Jeremy Forbing; Blackstaff's Book of 1000 Spells.json",
       "type": "spell",
       "name": "Echoing Blow",
@@ -899062,6 +899629,49 @@
       "classes": [
         "Warlock",
         "Psion"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Eden's First Rain:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Eden's First Rain",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Edict of the Iron Crown:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Edict of the Iron Crown",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -912396,6 +913006,29 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Eyes of Argus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Eyes of Argus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FoxfireVamp:Eyes of Babel:raw/homebrew/class/Foxfire94; Vampire.json",
       "type": "spell",
       "name": "Eyes of Babel",
@@ -912642,6 +913275,26 @@
         "Warlock",
         "Witch",
         "Druid"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Fabletongue:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Fabletongue",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -913038,6 +913691,27 @@
       "file": "raw/homebrew/spell/Frog God Games; Book of Lost Spells.json",
       "classes": [
         "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Fafnir's Ransom:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Fafnir's Ransom",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
         "Warlock",
         "Wizard"
       ],
@@ -930246,6 +930920,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Foxfire Gambit:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Foxfire Gambit",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:AdvancedArcaneries:Foxfire's Curse:raw/homebrew/spell/Foxfire94; Advanced Arcaneries.json",
       "type": "spell",
       "name": "Foxfire's Curse",
@@ -933182,6 +933877,26 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Frostlock:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Frostlock",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:WoW:Frostscythe:raw/2024/spells/foundry.json",
       "type": "spell",
       "name": "Frostscythe",
@@ -934869,6 +935584,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Gambit of the Red Queen:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Gambit of the Red Queen",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:VSS:Game of Fate:raw/homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - 2014.json",
       "type": "spell",
       "name": "Game of Fate",
@@ -935021,6 +935757,27 @@
       "classes": [
         "Sorcerer",
         "Warlock"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Gargoyle's Vigil:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Gargoyle's Vigil",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -936067,6 +936824,27 @@
         "Ranger",
         "Sorcerer",
         "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Gemini Incarnate:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Gemini Incarnate",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
         "Wizard"
       ],
       "className": null,
@@ -938465,6 +939243,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Gilded Invitation:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Gilded Invitation",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:TPM:Gilded Touch:raw/homebrew/class/Taron Pounds; Merchant.json",
       "type": "spell",
       "name": "Gilded Touch",
@@ -940122,6 +940921,26 @@
       "edition": "both",
       "file": "raw/homebrew/collection/Kobold Press; Book of Ebon Tides.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Gloamstitch:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Gloamstitch",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -943185,6 +944004,26 @@
       "classes": [
         "Cleric",
         "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Gravecount:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Gravecount",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
         "Warlock",
         "Wizard"
       ],
@@ -952300,6 +953139,28 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Heart of Glass:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Heart of Glass",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:BB1000S:Heart of Ice:raw/homebrew/spell/Scott Bean, Hearth Harris, Jeremy Forbing; Blackstaff's Book of 1000 Spells.json",
       "type": "spell",
       "name": "Heart of Ice",
@@ -952613,6 +953474,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Heartbeat of the Wild Hunt:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Heartbeat of the Wild Hunt",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:SugiesGrimoiretotheUnknown:Heartburn:raw/homebrew/spell/Sugie; Sugie's Grimoire to the Unknown.json",
       "type": "spell",
       "name": "Heartburn",
@@ -952768,6 +953650,26 @@
         "Cleric",
         "Ranger",
         "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Hearthpocket:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Hearthpocket",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Druid",
         "Wizard"
       ],
       "className": null,
@@ -952984,6 +953886,27 @@
       "classes": [
         "Druid",
         "Ranger"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Heartstring:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Heartstring",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -953336,6 +954259,28 @@
       "file": "raw/homebrew/spell/Azzy homebrew; Spells of Antiquity - Complete Edition.json",
       "classes": [
         "Druid"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Heaven in Chains:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Heaven in Chains",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -957212,6 +958157,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Hollow Tooth:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Hollow Tooth",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:VSS:Hollowing Curse:raw/homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - 2014.json",
       "type": "spell",
       "name": "Hollowing Curse",
@@ -958240,6 +959206,27 @@
       "id": "spell:BookOfAllThings:Horizon Edge:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
       "type": "spell",
       "name": "Horizon Edge",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Horizon Loop:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Horizon Loop",
       "source": "BookOfAllThings",
       "homebrew": true,
       "prerelease": false,
@@ -960243,6 +961230,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Hydra's Rebuke:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Hydra's Rebuke",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:ASO:Hydraulic Blast:raw/homebrew/subclass/AgenderArcee; AgenderArcee's Sourcerous Origins.json",
       "type": "spell",
       "name": "Hydraulic Blast",
@@ -960308,6 +961316,29 @@
       "file": "raw/homebrew/spell/Scott Bean, Hearth Harris, Jeremy Forbing; Blackstaff's Book of 1000 Spells.json",
       "classes": [
         "Bard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Hymn of the Long Dawn:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Hymn of the Long Dawn",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -963459,6 +964490,27 @@
       "file": "raw/homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - 2024.json",
       "classes": [
         "Witch"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Iðunn's Golden Apple:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Iðunn's Golden Apple",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -979711,6 +980763,47 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Lantern Masquerade:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Lantern Masquerade",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Lanternfish:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Lanternfish",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:WandsNWizards:Lapifors:raw/homebrew/spell/Murphen44; WandsNWizards.json",
       "type": "spell",
       "name": "Lapifors",
@@ -982979,6 +984072,26 @@
         "Druid",
         "Sorcerer",
         "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Leviathan's Wake:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Leviathan's Wake",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
         "Wizard"
       ],
       "className": null,
@@ -991795,6 +992908,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Magewasp:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Magewasp",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:KCAA:Magewright's Incantation:raw/homebrew/collection/Anthony Turco; Korranberg Chronicle Adventurers Almanac.json",
       "type": "spell",
       "name": "Magewright's Incantation",
@@ -995435,6 +996569,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Manticore's Grin:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Manticore's Grin",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:BB1000S:Mantle of Baravar:raw/homebrew/spell/Scott Bean, Hearth Harris, Jeremy Forbing; Blackstaff's Book of 1000 Spells.json",
       "type": "spell",
       "name": "Mantle of Baravar",
@@ -998953,6 +1000108,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Maw of the Worldwyrm:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Maw of the Worldwyrm",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:XGE:Maximilian's Earthen Grasp:raw/2024/spells/spells-xge.json",
       "type": "spell",
       "name": "Maximilian's Earthen Grasp",
@@ -1001138,6 +1002314,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Mercy's Wager:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Mercy's Wager",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FftForbiddenTome:Mercybrand:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "type": "spell",
       "name": "Mercybrand",
@@ -1002548,6 +1003745,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Midnight Orrery:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Midnight Orrery",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:VSS:Might of the Abyss:raw/homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - 2014.json",
       "type": "spell",
       "name": "Might of the Abyss",
@@ -1002738,6 +1003956,27 @@
       "file": "raw/homebrew/spell/Murphen44; WandsNWizards.json",
       "classes": [
         "Sorcerer"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Mimic's Manners:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Mimic's Manners",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1017848,6 +1019087,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Orchard of the Phoenix:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Orchard of the Phoenix",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:WandsNWizards:Orchideous:raw/homebrew/spell/Murphen44; WandsNWizards.json",
       "type": "spell",
       "name": "Orchideous",
@@ -1019101,6 +1020361,26 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Ouroboros Seal:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Ouroboros Seal",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:dm08:Outflanking Boon:raw/homebrew/collection/Kobold Press; Deep Magic 08 Battle Magic.json",
       "type": "spell",
       "name": "Outflanking Boon",
@@ -1020143,6 +1021423,27 @@
       "file": "raw/homebrew/collection/Anthony Turco; Korranberg Chronicle Psions Primer.json",
       "classes": [
         "Empath"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Pandora's Last Hope:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Pandora's Last Hope",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1022067,6 +1023368,28 @@
       "file": "raw/homebrew/spell/SwEcky; Spells by SwEcky.json",
       "classes": [
         "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Persephone's Pomegranate:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Persephone's Pomegranate",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
         "Warlock",
         "Wizard"
       ],
@@ -1024499,6 +1025822,28 @@
       "file": "raw/homebrew/spell/Frog God Games; Book of Lost Spells.json",
       "classes": [
         "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Pilgrim's Rose:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Pilgrim's Rose",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Ranger",
         "Wizard"
       ],
       "className": null,
@@ -1028120,6 +1029465,27 @@
       "file": "raw/homebrew/class/DM_Havuhk; The Witch.json",
       "classes": [
         "Witch"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Poppet of Mercy:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Poppet of Mercy",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1032805,6 +1034171,27 @@
       "file": "raw/homebrew/collection/Sterling Vermin Adventuring Co.; The Ultimate Adventurer's Handbook.json",
       "classes": [
         "Sorcerer"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Prismatic Covenant:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Prismatic Covenant",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1040713,6 +1042100,27 @@
       "file": "raw/homebrew/spell/Azzy homebrew; Spells of Antiquity - Complete Edition.json",
       "classes": [
         "Artificer",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Ragnarök in a Bottle:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Ragnarök in a Bottle",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
         "Druid",
         "Sorcerer",
         "Warlock",
@@ -1051479,6 +1052887,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Riftchaser:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Riftchaser",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Ranger",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FftForbiddenTome:Riftlash:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "type": "spell",
       "name": "Riftlash",
@@ -1054384,6 +1055813,28 @@
       "file": "raw/homebrew/spell/Portent Press; Orana's Expanded Spellbook.json",
       "classes": [
         "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Ruby of Reprisal:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Ruby of Reprisal",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
         "Wizard"
       ],
       "className": null,
@@ -1060425,6 +1061876,29 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Second Sunrise:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Second Sunrise",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:Artes:Second Surge:raw/homebrew/spell/tactical_hotpants; Artes.json",
       "type": "spell",
       "name": "Second Surge",
@@ -1062017,6 +1063491,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Selene's Returning Crescent:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Selene's Returning Crescent",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:9F:Self Levitation:raw/homebrew/feat/Gadget Blanchard; 9 New Feats.json",
       "type": "spell",
       "name": "Self Levitation",
@@ -1062957,6 +1064452,27 @@
       "file": "raw/homebrew/collection/Yorviing; Yorviing's Arcane Grimoire.json",
       "classes": [
         "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Seraph of Six Blades:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Seraph of Six Blades",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
         "Wizard"
       ],
       "className": null,
@@ -1073675,6 +1075191,28 @@
       "file": "raw/homebrew/spell/Johnny Tek; The Prestige Spells of Illusion.json",
       "classes": [
         "Artificer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Skybreaker Bell:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Skybreaker Bell",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
         "Wizard"
       ],
       "className": null,
@@ -1086506,6 +1088044,27 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Starhook:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Starhook",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:GaldeveerTanksandFlanks:Starlepoof:raw/homebrew/collection/Galdeveer; Tanks and Flanks.json",
       "type": "spell",
       "name": "Starlepoof",
@@ -1088410,6 +1089969,28 @@
       "edition": "both",
       "file": "raw/homebrew/collection/Privateer Press; Iron Kingdoms Requiem - Borderlands & Beyond.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Stillguise:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Stillguise",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -1092159,6 +1093740,26 @@
       "classes": [
         "Cleric",
         "Druid"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Stormstitch:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Stormstitch",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1098187,6 +1099788,49 @@
       "classes": [
         "Cleric",
         "Paladin"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Sundog:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Sundog",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Sunlance:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Sunlance",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Sorcerer",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1105453,6 +1107097,133 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Angel's Muster:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Angel's Muster",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Apothecary's Slime:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Apothecary's Slime",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Ashes of Babel:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Ashes of Babel",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Banshee's Aria:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Banshee's Aria",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Basilisk's Wink:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Basilisk's Wink",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Beanstalk Stair:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Beanstalk Stair",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:HFN2025:The Bends:raw/homebrew/collection/Loot Tavern; Heliana's Field Notes Vol. 2025.json",
       "type": "spell",
       "name": "The Bends",
@@ -1105539,6 +1107310,278 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Black Banner of Ares:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Black Banner of Ares",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Black Star of Nyx:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Black Star of Nyx",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Blood of Tomorrow:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Blood of Tomorrow",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Censor's Quill:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Censor's Quill",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Changeling's Tailor:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Changeling's Tailor",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Choir of Keys:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Choir of Keys",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Ranger",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The City Beneath the Ruins:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The City Beneath the Ruins",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The City of Seven Candles:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The City of Seven Candles",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Clock That Eats Magic:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Clock That Eats Magic",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Clockmaker's Heart:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Clockmaker's Heart",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Comet's Chosen:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Comet's Chosen",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Courtier's Compass:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Courtier's Compass",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Paladin",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Cricket's Jury:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Cricket's Jury",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FftForbiddenTome:The Crown of Borrowed Seasons:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "type": "spell",
       "name": "The Crown of Borrowed Seasons",
@@ -1105552,6 +1107595,111 @@
         "Bard",
         "Druid",
         "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Crownless Verdict:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Crownless Verdict",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Deep King's Chisel:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Deep King's Chisel",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Devil's Advocate:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Devil's Advocate",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Devil's Dilemma:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Devil's Dilemma",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Devil's Grand Wager:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Devil's Grand Wager",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
         "Wizard"
       ],
       "className": null,
@@ -1105578,6 +1107726,301 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Dreaming Sentinel:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Dreaming Sentinel",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Dryad's Dowry:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Dryad's Dowry",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Dune Mariner:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Dune Mariner",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Emperor's New Armor:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Emperor's New Armor",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Empty Throne:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Empty Throne",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Everlasting Rune:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Everlasting Rune",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Fall of Icarus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Fall of Icarus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Feast of Tantalus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Feast of Tantalus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Feast of Valhalla:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Feast of Valhalla",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Ferryman of Lethe:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Ferryman of Lethe",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Ferryman's Obol:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Ferryman's Obol",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The First Fable:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The First Fable",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The First Spell:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The First Spell",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The First Whisper:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The First Whisper",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:EmperrorsNewGroove:The Flood:raw/homebrew/collection/Emperror; Emperror's New Groove.json",
       "type": "spell",
       "name": "The Flood",
@@ -1105590,6 +1108033,26 @@
       "classes": [
         "Cleric",
         "Druid"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Forge of Hephaestus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Forge of Hephaestus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1105631,6 +1108094,26 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Giant's Marble:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Giant's Marble",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FoxfireVamp:The Gift of False Life:raw/homebrew/class/Foxfire94; Vampire.json",
       "type": "spell",
       "name": "The Gift of False Life",
@@ -1105641,6 +1108124,48 @@
       "edition": "both",
       "file": "raw/homebrew/class/Foxfire94; Vampire.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Gilded Lure:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Gilded Lure",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Gilded Masquerade:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Gilded Masquerade",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -1105668,6 +1108193,70 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Glasswright's Miracle:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Glasswright's Miracle",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Gods Must Answer:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Gods Must Answer",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Golden Fleece:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Golden Fleece",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FftForbiddenTome:The Grand Orchestra:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "type": "spell",
       "name": "The Grand Orchestra",
@@ -1105681,6 +1108270,298 @@
         "Bard",
         "Sorcerer",
         "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Great Unbinding:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Great Unbinding",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Green Knight's Due:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Green Knight's Due",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Grimoire of Unlived Lives:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Grimoire of Unlived Lives",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hanging Gardens:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hanging Gardens",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Heel of Achilles:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Heel of Achilles",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Horn of Jericho:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Horn of Jericho",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hornet's Crown:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hornet's Crown",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hound of Annwn:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hound of Annwn",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hourglass of Empires:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hourglass of Empires",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hundred Hands of Briareus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hundred Hands of Briareus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hundred-Year Apprenticeship:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hundred-Year Apprenticeship",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hundredfold Remedy:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hundredfold Remedy",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Hunt of Actaeon:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Hunt of Actaeon",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Inkbound Sea:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Inkbound Sea",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
         "Wizard"
       ],
       "className": null,
@@ -1105731,6 +1108612,428 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Iron Locusts:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Iron Locusts",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Jester's Due:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Jester's Due",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Jester's Jaw:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Jester's Jaw",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Judas Kiss:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Judas Kiss",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Kindly Scarecrow:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Kindly Scarecrow",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The King Beneath the Mountain:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The King Beneath the Mountain",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The King's Portion:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The King's Portion",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Last Candle:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Last Candle",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Last Hunt of Orion:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Last Hunt of Orion",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Last Matchstick:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Last Matchstick",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Last Thread of Immortality:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Last Thread of Immortality",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Law of Bread and Salt:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Law of Bread and Salt",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Paladin",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Lazarus Tree:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Lazarus Tree",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Leviathan's Chapel:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Leviathan's Chapel",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Library Beneath Your Skin:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Library Beneath Your Skin",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Library of Ash:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Library of Ash",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Lion's Second Heart:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Lion's Second Heart",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Living Epic:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Living Epic",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Locksmith's Paradox:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Locksmith's Paradox",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Lyre of Orpheus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Lyre of Orpheus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:EchoesOfRenaissance:The Magnificent's Authority:raw/homebrew/collection/Metis Creative; Historica Arcanum - Echoes Of Renaissance.json",
       "type": "spell",
       "name": "The Magnificent's Authority",
@@ -1105769,6 +1109072,89 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Magpie's Manuscript:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Magpie's Manuscript",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Martyr's Portrait:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Martyr's Portrait",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Masque of Ballots:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Masque of Ballots",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Midas Plague:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Midas Plague",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FftForbiddenTome:The Midnight Caravan:raw/homebrew/collection/The Last Archivist; Fragments of the Forbidden Tome.json",
       "type": "spell",
       "name": "The Midnight Caravan",
@@ -1105783,6 +1109169,88 @@
         "Druid",
         "Sorcerer",
         "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Midnight Coach:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Midnight Coach",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Mirror of Honest Faces:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Mirror of Honest Faces",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Ninth Wave:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Ninth Wave",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Notary's Phoenix:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Notary's Phoenix",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
         "Wizard"
       ],
       "className": null,
@@ -1105812,6 +1109280,241 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Oracle of Empty Graves:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Oracle of Empty Graves",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Orchard of Sleeping Queens:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Orchard of Sleeping Queens",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Orchard of Swords:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Orchard of Swords",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Paladin",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Page's Catch:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Page's Catch",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Pale Cocoon:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Pale Cocoon",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Portrait That Outlives You:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Portrait That Outlives You",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Potter's Blessing:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Potter's Blessing",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Prison of Seven Facets:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Prison of Seven Facets",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Promethean Gift:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Promethean Gift",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Prospector's Bell:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Prospector's Bell",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Ragpicker's Loom:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Ragpicker's Loom",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:TalentPsionicsOpenPlaytestRound2:The Real:raw/homebrew/collection/MCDM Productions; The Talent and Psionics Open Playtest Round 2.json",
       "type": "spell",
       "name": "The Real",
@@ -1105823,6 +1109526,529 @@
       "file": "raw/homebrew/collection/MCDM Productions; The Talent and Psionics Open Playtest Round 2.json",
       "classes": [
         "The Talent"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Reluctant Martyr:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Reluctant Martyr",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The River of Yesterday:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The River of Yesterday",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Riverwright's Quill:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Riverwright's Quill",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Road Not Taken:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Road Not Taken",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Saint of Empty Wells:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Saint of Empty Wells",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Saint's Golden Thread:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Saint's Golden Thread",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Salamander's Hearth:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Salamander's Hearth",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Sandman's Procession:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Sandman's Procession",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Scales of Anubis:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Scales of Anubis",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Sculptor of Faces:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Sculptor of Faces",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Sea Witch's Bargain:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Sea Witch's Bargain",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Seamstress of Winter:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Seamstress of Winter",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Sentence of Sisyphus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Sentence of Sisyphus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Seven Seals of Wrath:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Seven Seals of Wrath",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Shieldbearer's Halo:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Shieldbearer's Halo",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Sieve of Iris:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Sieve of Iris",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Sin-Eater:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Sin-Eater",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Siren's Ovation:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Siren's Ovation",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Sphinx's Missing Page:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Sphinx's Missing Page",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Stolen Door:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Stolen Door",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Stolen Volley:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Stolen Volley",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Strength of Antaeus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Strength of Antaeus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Thorn King's Verdict:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Thorn King's Verdict",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Thorn Queen's Embrace:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Thorn Queen's Embrace",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Thunderbolt of Zeus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Thunderbolt of Zeus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
       ],
       "className": null,
       "classSource": null,
@@ -1105848,6 +1110074,91 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:The Traitor's Ballad:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Traitor's Ballad",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Trial of the Worthy:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Trial of the Worthy",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Twenty Faces of Fate:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Twenty Faces of Fate",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Twin Chalices:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Twin Chalices",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:FoxfireVamp:The Unfettered Heart:raw/homebrew/class/Foxfire94; Vampire.json",
       "type": "spell",
       "name": "The Unfettered Heart",
@@ -1105858,6 +1110169,301 @@
       "edition": "both",
       "file": "raw/homebrew/class/Foxfire94; Vampire.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Uninvited Echo:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Uninvited Echo",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Unsetting Sun:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Unsetting Sun",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Unwritten Atlas:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Unwritten Atlas",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Uphill River:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Uphill River",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Usurped Horizon:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Usurped Horizon",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Usurper's Crown:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Usurper's Crown",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Vault of Heaven:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Vault of Heaven",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Wayside Inn:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Wayside Inn",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Well of Lost Things:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Well of Lost Things",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Wild Swans:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Wild Swans",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Witch's Walking House:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Witch's Walking House",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Witches' Sabbath:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Witches' Sabbath",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Wyrm's Bequest:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Wyrm's Bequest",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:The Wyrm's Rupture:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "The Wyrm's Rupture",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -1106044,6 +1110650,27 @@
       "edition": "both",
       "file": "raw/homebrew/collection/hafdon; zorq.json",
       "classes": [
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Thief of Hours:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Thief of Hours",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
         "Wizard"
       ],
       "className": null,
@@ -1110885,6 +1115512,28 @@
       "edition": "both",
       "file": "raw/homebrew/spell/somanyrobots; So Many Spells.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Titan's Silhouette:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Titan's Silhouette",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Paladin",
+        "Ranger",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -1136566,6 +1141215,26 @@
       "spellcastingAbility": null
     },
     {
+      "id": "spell:BookOfAllThings:Wickreaver:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Wickreaver",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "spell:WidowgastWoF:Widogast's Web of Fire:raw/homebrew/spell/Matthew Mercer; Widogast's Web of Fire.json",
       "type": "spell",
       "name": "Widogast's Web of Fire",
@@ -1139436,6 +1144105,27 @@
       "edition": "both",
       "file": "raw/homebrew/class/Worlds Beyond Number; Witch.json",
       "classes": [],
+      "className": null,
+      "classSource": null,
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "spell:BookOfAllThings:Witch's Hem:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "spell",
+      "name": "Witch's Hem",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
       "className": null,
       "classSource": null,
       "hd": null,
@@ -1175477,6 +1180167,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "subclass:BookOfAllThings:Founder of the Ninth School:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "Founder of the Ninth School",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "subclass:CC:Four Winds:raw/homebrew/class/Fiddlestics; Cultivator.json",
       "type": "subclass",
       "name": "Four Winds",
@@ -1186241,6 +1190947,22 @@
       "classes": [],
       "className": "Bard",
       "classSource": "PHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "subclass:BookOfAllThings:Master of One Spell:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "Master of One Spell",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
       "hd": null,
       "spellcastingAbility": null
     },
@@ -1207029,6 +1211751,38 @@
       "spellcastingAbility": null
     },
     {
+      "id": "subclass:BookOfAllThings:Sage of the Akashic Record:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "Sage of the Akashic Record",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "subclass:BookOfAllThings:Sage of the Inverted Grimoire:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "Sage of the Inverted Grimoire",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "subclass:SGttEH24:Salvation Chapter:raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt - 2024.json",
       "type": "subclass",
       "name": "Salvation Chapter",
@@ -1218533,6 +1223287,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "subclass:BookOfAllThings:The Chimeric Magus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "The Chimeric Magus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "subclass:EldArc:The Chosen of Mystra:raw/homebrew/class/devikyn; Eldritch Arcana.json",
       "type": "subclass",
       "name": "The Chosen of Mystra",
@@ -1220021,6 +1224791,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "subclass:BookOfAllThings:The Godwright:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "The Godwright",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "subclass:COFSA:The Gray Portrait:raw/homebrew/collection/Genuine Fantasy Press; The Compendium of Forgotten Secrets - Awakening.json",
       "type": "subclass",
       "name": "The Gray Portrait",
@@ -1220865,6 +1225651,22 @@
       "classes": [],
       "className": "Warlock",
       "classSource": "PHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "subclass:BookOfAllThings:The Living Nexus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "The Living Nexus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
       "hd": null,
       "spellcastingAbility": null
     },
@@ -1222341,6 +1227143,22 @@
       "spellcastingAbility": null
     },
     {
+      "id": "subclass:BookOfAllThings:The Thousandfold Magus:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "The Thousandfold Magus",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
       "id": "subclass:LLWrcE:The Titan:raw/homebrew/class/LaserLlama; Alternate Warlock.json",
       "type": "subclass",
       "name": "The Titan",
@@ -1222849,6 +1227667,22 @@
       "classes": [],
       "className": "Warlock",
       "classSource": "PHB",
+      "hd": null,
+      "spellcastingAbility": null
+    },
+    {
+      "id": "subclass:BookOfAllThings:The Weave Incarnate:raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "type": "subclass",
+      "name": "The Weave Incarnate",
+      "source": "BookOfAllThings",
+      "homebrew": true,
+      "prerelease": false,
+      "external": false,
+      "edition": "both",
+      "file": "raw/homebrew/collection/The Voice Before Time; The Book of All Things.json",
+      "classes": [],
+      "className": "Wizard",
+      "classSource": "XPHB",
       "hd": null,
       "spellcastingAbility": null
     },
