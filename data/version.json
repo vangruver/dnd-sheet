@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-24T15:34:10.455Z",
+  "generatedAt": "2026-12-25T15:35:23.269Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "062979352bea615fe47a61b86d7382660274ca63"
+      "commit": "3dab1a75b5bbecf8d7a423329f55ca57cc959a4c"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 77318,
+    "entities": 78057,
     "official": 11663,
-    "homebrew": 65655,
+    "homebrew": 66394,
     "external": 68
   },
   "homebrew": {
@@ -81,7 +81,7 @@
       "raw/homebrew/class/Dan_UwU; Dancer.json",
       "raw/homebrew/class/Deakin Bennett; The Noble.json",
       "raw/homebrew/class/Devikyn; Dragoon revisited.json",
-      "raw/homebrew/class/Dillon, Haeck, Hübrich, Lewis, Pinto; The Game Master's Book of Legendary Draongs.json",
+      "raw/homebrew/class/Dillon, Haeck, Hübrich, Lewis, Pinto; The Game Master's Book of Legendary Dragons.json",
       "raw/homebrew/class/Dusk Zargoth; Barbarian Rework.json",
       "raw/homebrew/class/Dusk Zargoth; Fighter Rework.json",
       "raw/homebrew/class/Dusk Zargoth; Monk Rework.json",
@@ -383,6 +383,7 @@
       "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json",
       "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt.json",
       "raw/homebrew/collection/MrVauxs; The Campaign of Nowa.json",
+      "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
       "raw/homebrew/collection/Nedrapter; Nedrapter's Expanded Dangers.json",
       "raw/homebrew/collection/Niels de Jong; Children of the Dragon.json",
       "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
@@ -697,7 +698,7 @@
       "raw/homebrew/subclass/zeek0; Hearth Domain Cleric.json",
       "raw/homebrew/subclass/zeek0; Ruin Domain.json"
     ],
-    "classFileCount": 650,
+    "classFileCount": 651,
     "raceFiles": [
       "raw/homebrew/class/Aron; Demi-Dragon.json",
       "raw/homebrew/class/High Lord Amaram; Witcher Class.json",
@@ -794,6 +795,7 @@
       "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json",
       "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt.json",
       "raw/homebrew/collection/MrVauxs; The Campaign of Nowa.json",
+      "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
       "raw/homebrew/collection/Nedrapter; Nedrapter's Expanded Dangers.json",
       "raw/homebrew/collection/Niels de Jong; Children of the Dragon.json",
       "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
@@ -925,7 +927,7 @@
       "raw/homebrew/subrace/Valerion; Silverwit Halfling.json",
       "raw/homebrew/subrace/themagictavern; Genasi Subraces.json"
     ],
-    "raceFileCount": 225,
+    "raceFileCount": 226,
     "filesByType": {
       "item": [
         "raw/homebrew/background/D&D Wiki; Featured Quality Backgrounds.json",
@@ -1126,6 +1128,7 @@
         "raw/homebrew/collection/Monte Cook; Arcana of the Ancients.json",
         "raw/homebrew/collection/Morgan; Morgan's Arsenal of DM Tools.json",
         "raw/homebrew/collection/MrVauxs; The Campaign of Nowa.json",
+        "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
         "raw/homebrew/collection/Niels de Jong; Children of the Dragon.json",
         "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
         "raw/homebrew/collection/Nord Games; Game Master's Toolbox Ultimate Bestiary Revenge of the Horde.json",
@@ -1429,6 +1432,7 @@
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json",
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt.json",
         "raw/homebrew/collection/MrVauxs; The Campaign of Nowa.json",
+        "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
         "raw/homebrew/collection/Nedrapter; Nedrapter's Expanded Dangers.json",
         "raw/homebrew/collection/Niels de Jong; Children of the Dragon.json",
         "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
@@ -1677,6 +1681,7 @@
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt.json",
         "raw/homebrew/collection/Monte Cook; Arcana of the Ancients.json",
         "raw/homebrew/collection/MrVauxs; The Campaign of Nowa.json",
+        "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
         "raw/homebrew/collection/Nedrapter; Nedrapter's Expanded Dangers.json",
         "raw/homebrew/collection/Niels de Jong; Children of the Dragon.json",
         "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
@@ -1843,6 +1848,7 @@
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt - 2024.json",
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json",
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt.json",
+        "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
         "raw/homebrew/collection/Nedrapter; Nedrapter's Expanded Dangers.json",
         "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
         "raw/homebrew/collection/Nord Games; Treacherous Traps.json",
@@ -1882,7 +1888,7 @@
         "raw/homebrew/class/D'Artagnan; Summoner.json",
         "raw/homebrew/class/DM_Havuhk; The Witch.json",
         "raw/homebrew/class/DXHHH101; The Marksman.json",
-        "raw/homebrew/class/Dillon, Haeck, Hübrich, Lewis, Pinto; The Game Master's Book of Legendary Draongs.json",
+        "raw/homebrew/class/Dillon, Haeck, Hübrich, Lewis, Pinto; The Game Master's Book of Legendary Dragons.json",
         "raw/homebrew/class/Dusk Zargoth; Fighter Rework.json",
         "raw/homebrew/class/Dusk Zargoth; Monk Rework.json",
         "raw/homebrew/class/Dusk Zargoth; Rogue Rework.json",
@@ -2072,6 +2078,7 @@
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt - 2024.json",
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json",
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt.json",
+        "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
         "raw/homebrew/collection/Nedrapter; Nedrapter's Expanded Dangers.json",
         "raw/homebrew/collection/Niels de Jong; Children of the Dragon.json",
         "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
@@ -2278,6 +2285,7 @@
         "raw/homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt.json",
         "raw/homebrew/collection/Monte Cook; Arcana of the Ancients.json",
         "raw/homebrew/collection/MrVauxs; The Campaign of Nowa.json",
+        "raw/homebrew/collection/Nat19; Somnus Domina - Lyre's Guide to Retia.json",
         "raw/homebrew/collection/Niels de Jong; Children of the Dragon.json",
         "raw/homebrew/collection/Niels de Jong; Legacy of the Dragon.json",
         "raw/homebrew/collection/Nord Games; Treacherous Traps.json",
