@@ -1,20 +1,20 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-25T15:35:23.269Z",
+  "generatedAt": "2026-12-26T14:49:15.171Z",
   "sources": [
     {
       "key": "2024",
       "url": "https://github.com/5etools-mirror-3/5etools-src.git",
       "type": "official",
       "edition": "2024",
-      "commit": "01b77a4f43acd1de2822250d1046f1a4d83334ec"
+      "commit": "0f39b6990933ece4bd4f3a608f741eefd26a9723"
     },
     {
       "key": "2014",
       "url": "https://github.com/5etools-mirror-3/5etools-2014-src.git",
       "type": "official",
       "edition": "2014",
-      "commit": "7fbfd196fbe20142a76bf16e7581d6f654551a5c"
+      "commit": "392ce056e511a8b52ed6cfda172975667b13531d"
     },
     {
       "key": "homebrew",
