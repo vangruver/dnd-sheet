@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-27T15:13:31.920Z",
+  "generatedAt": "2026-12-28T18:48:29.930Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "3dab1a75b5bbecf8d7a423329f55ca57cc959a4c"
+      "commit": "8d52d2f57191c034bafa0fcf34f2671311cc85ed"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 78057,
+    "entities": 78309,
     "official": 11663,
-    "homebrew": 66394,
+    "homebrew": 66646,
     "external": 68
   },
   "homebrew": {
