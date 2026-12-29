@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-28T18:48:29.930Z",
+  "generatedAt": "2026-12-29T16:20:49.701Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "8d52d2f57191c034bafa0fcf34f2671311cc85ed"
+      "commit": "3dca7822c20efa360e3476ee1b7fdee7c01ab5d6"
     },
     {
       "key": "prerelease",
