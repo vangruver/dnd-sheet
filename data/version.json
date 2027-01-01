@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generatedAt": "2026-12-31T16:09:32.556Z",
+  "generatedAt": "2027-01-01T16:30:57.542Z",
   "sources": [
     {
       "key": "2024",
@@ -21,7 +21,7 @@
       "url": "https://github.com/TheGiddyLimit/homebrew.git",
       "type": "homebrew",
       "edition": "both",
-      "commit": "3dca7822c20efa360e3476ee1b7fdee7c01ab5d6"
+      "commit": "034ed7df70991f7f0ead02917f192aaa524b84ab"
     },
     {
       "key": "prerelease",
@@ -39,9 +39,9 @@
     }
   ],
   "totals": {
-    "entities": 78309,
+    "entities": 78802,
     "official": 11663,
-    "homebrew": 66646,
+    "homebrew": 67139,
     "external": 68
   },
   "homebrew": {
@@ -1273,7 +1273,6 @@
         "raw/homebrew/class/KibblesTasty; Spellblade.json",
         "raw/homebrew/class/LaserLlama; Alternate Warlock.json",
         "raw/homebrew/class/LaserLlama; Alternate Wizard.json",
-        "raw/homebrew/class/LaserLlama; Psion.json",
         "raw/homebrew/class/Lord Woolfy; Woolfy's Kitsune Witch.json",
         "raw/homebrew/class/MCDM Productions; The Illrigger Class.json",
         "raw/homebrew/class/MCDM Productions; The Illrigger Revised.json",
